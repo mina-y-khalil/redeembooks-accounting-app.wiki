@@ -5,7 +5,8 @@
 </p>
 
 ## 🚀 Mission Statement
-I started building **RedeemBooks Accounting App** during my time at **App Academy in San Francisco** as my graduation capstone project.  
+I started building **RedeemBooks Accounting App** during my time at **App Academy in San Francisco** as my graduation capstone project.
+  
 Having spent **over a decade in accounting and auditing**, I know firsthand the inefficiencies companies face when managing **Accounts Payable (AP)** and overall financial operations.  
 
 I hold a **Bachelor’s degree in Accounting** and a **Postgraduate Diploma in Global Business**, which, combined with my extensive hands-on experience, shapes the way I design and implement this system.  
