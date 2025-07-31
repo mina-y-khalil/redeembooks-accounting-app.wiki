@@ -81,5 +81,5 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
 
 ## 📸 Screenshots & Live Demo
 
-- 🌐 **Live Demo** 🔗 [Visit the Live Site](https://redeembooks-accounting-app.onrender.com)
+- 🌐 **Live Demo** 🔗 [Click Here](https://redeembooks-accounting-app.onrender.com)
 - Screenshots will be added later.
