@@ -8,6 +8,11 @@
 I started building **RedeemBooks Accounting App** during my time at **App Academy in San Francisco** as my graduation capstone project.  
 Having spent **over a decade in accounting and auditing**, I know firsthand the inefficiencies companies face when managing **Accounts Payable (AP)** and overall financial operations.  
 
+I hold a **Bachelor’s degree in Accounting** and a **Postgraduate Diploma in Global Business**, which, combined with my extensive hands-on experience, shapes the way I design and implement this system.  
+Throughout my career, I’ve worked with and am highly familiar with leading accounting systems worldwide, including **SAP**, **QuickBooks**, and **Deltek**.  
+
+This app is just the **starting point** of a larger vision — I aim to make RedeemBooks a **one-stop solution for complete company management**.  
+
 This project applies my **professional experience with GAAP principles used in the U.S.**, combined with my **technical skills** in full-stack development, to create a **modern, scalable accounting solution**.  
 My goal is to make RedeemBooks a **one-stop platform for complete company financial management**, bridging the gap between advanced accounting systems and intuitive, user-friendly web apps.
 
