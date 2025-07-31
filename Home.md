@@ -61,7 +61,7 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
 - **Inventory Management** for stock and procurement tracking  
 - **Asset Management** including depreciation tracking  
 - **Advanced Reports & Analytics** for actionable insights  
-- **AI-Powered Automation** for decision-making and automated data extraction from documents  
+- **AI-Powered Automation:** Planned training in **AI and Machine Learning** after completing this capstone to add intelligent decision-making tools and automated data extraction from documents
 - **And much more** to transform RedeemBooks into a complete financial management solution  
 
 ---
