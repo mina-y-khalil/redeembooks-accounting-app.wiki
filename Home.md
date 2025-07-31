@@ -1,0 +1,60 @@
+# Welcome to the RedeemBooks Accounting App Wiki!  
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/wikiredeembooks.jpg" alt="Wiki" />
+</p>
+
+## 🚀 Mission Statement
+I started building **RedeemBooks Accounting App** during my time at **App Academy in San Francisco** as my graduation capstone project.  
+Having spent **over a decade in accounting and auditing**, I know firsthand the inefficiencies companies face when managing **Accounts Payable (AP)** and overall financial operations.  
+
+This project applies my **professional experience with GAAP principles used in the U.S.**, combined with my **technical skills** in full-stack development, to create a **modern, scalable accounting solution**.  
+My goal is to make RedeemBooks a **one-stop platform for complete company financial management**, bridging the gap between advanced accounting systems and intuitive, user-friendly web apps.
+
+---
+
+## 🛠️ Tech Stack
+- **Backend:** Flask, SQLAlchemy, Python  
+- **Frontend:** React, Redux  
+- **Database:** PostgreSQL  
+- **Authentication:** Flask-Login, Secure session handling  
+- **Design Tools:** Figma, Photoshop, Illustrator  
+- **Deployment:** Currently on **Render** *(planned migration to AWS or Azure for scalability)*  
+
+---
+
+## ✅ Current MVP Features (Capstone Scope)
+- **Multi-Company & Multi-User Support** with roles (Owner, Manager, Staff)  
+- **Vendor Management:** CRUD operations, payment methods, W-9 document handling  
+- **Invoice Management:** Full CRUD, approval workflow, voucher dates, status tracking  
+- **Payments:** Supports partial payments, automatically updates invoice status  
+
+---
+
+## 🔮 Future Enhancements
+- **Accounts Receivable (AR)** tracking  
+- **Invoice Lifecycle Management** for full AP/AR processing  
+- **Financial Statement Generation** for real-time reporting  
+- **Expense Management** for better spending control  
+- **Inventory Management** for stock and procurement tracking  
+- **Asset Management** including depreciation tracking  
+- **Advanced Reports & Analytics** for actionable insights  
+- **AI-Powered Automation** for decision-making and automated data extraction from documents  
+- **And much more** to transform RedeemBooks into a complete financial management solution  
+
+---
+
+## 📚 Wiki Sections
+- [Feature List](Feature-List) – Detailed MVP features  
+- [Database Schema](Database-Schema) – Full schema with relationships and indexing  
+- [Backend API Routes](Backend-API-Routes) – JSON endpoints for database access  
+- [User Stories](User-Stories) – Acceptance criteria for each feature  
+- [Frontend Routes](Frontend-Routes) – React and Redux page structure  
+- [Wireframes](Wire-Frames) – Professional designs created in Figma, Photoshop, Illustrator  
+- [Redux State Shape](Redux-State-Shape) – Centralized data store structure  
+- [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/3) – Task tracking and workflow visualization  
+
+---
+
+## 📸 Screenshots & Live Demo
+Screenshots and a live demo link will be added after the full deployment of the project.
