@@ -39,7 +39,7 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 | username | varchar | not null |
 | email | varchar | not null, unique |
 | hashed_password | varchar | not null |
-| role | varchar | enum: owner, manager, staff |
+| role | varchar | **Enum:** `('owner', 'manager', 'staff')` |
 | created_at | timestamp | defaults to now |
 | updated_at | timestamp | auto-updated |
 
@@ -85,7 +85,7 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 | county | varchar | optional |
 | state | varchar | optional |
 | zipcode | varchar | optional |
-| preferred_payment_method | varchar | enum: ACH, Check, Wire |
+| preferred_payment_method | varchar | **Enum:** `('ACH', 'Check', 'Wire')` |
 | payment_terms | varchar | e.g., Net 30 |
 | w9_document_url | varchar | optional |
 | created_at | timestamp | defaults to now |
@@ -120,7 +120,7 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 | voucher_date | date | optional |
 | due_date | date | not null |
 | amount | numeric(10,2) | not null |
-| status | varchar | default: pending |
+| status | varchar | **Enum:** `('pending', 'approved', 'paid')`, default: `pending` |
 | approved_by | integer | foreign key → users |
 | approval_date | date | optional |
 | description | text | optional |
@@ -141,7 +141,7 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 | user_id | integer | foreign key → users |
 | payment_date | date | not null |
 | amount | numeric(10,2) | not null |
-| method | varchar | enum: ACH, Check, Wire |
+| method | varchar | **Enum:** `('ACH', 'Check', 'Wire')` |
 | reference_number | varchar | optional |
 | notes | text | optional |
 | batch_id | integer | foreign key → payment_batches |
@@ -160,7 +160,7 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 | batch_date | date | not null |
 | total_amount | numeric(12,2) | calculated |
 | scheduled_for | date | optional |
-| status | varchar | default: scheduled |
+| status | varchar | **Enum:** `('scheduled', 'processed')`, default: `scheduled` |
 | created_at | timestamp | defaults to now |
 | updated_at | timestamp | auto-updated |
 
@@ -186,7 +186,7 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 | id | integer | primary key |
 | user_id | integer | foreign key → users |
 | company_id | integer | foreign key → companies |
-| action | varchar | enum: create, update, delete |
+| action | varchar | **Enum:** `('create', 'update', 'delete')` |
 | table_name | varchar | name of affected table |
 | record_id | integer | affected record |
 | old_data | text | JSON of previous values |
