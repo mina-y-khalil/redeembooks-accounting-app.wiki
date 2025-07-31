@@ -75,7 +75,7 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
 - [Frontend Routes](05%E2%80%90-Frontend-Routes) – React and Redux page structure  
 - [Wire Frames](06%E2%80%90-Wire-Frames) – Professional designs created in Figma, Photoshop, Illustrator  
 - [Redux State Shape](07%E2%80%90-Redux-State-Shape) – Centralized data store structure  
-- [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/3) – Task tracking and workflow visualization
+- [Kanban / Scrum Board](08%E2%80%90-Kanban-Scrum-Board) – Task tracking and workflow visualization
 
 ---
 
