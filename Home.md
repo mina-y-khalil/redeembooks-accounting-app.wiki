@@ -68,13 +68,13 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
 ---
 
 ## 📚 Wiki Sections
-- [Feature List](01%20Feature%20List) – Detailed MVP features  
-- [Database Schema](02%20Database%20Schema) – Full schema with relationships and indexing  
-- [Backend API Routes](03%20Backend%20API%20Routes) – JSON endpoints for database access  
-- [User Stories](04%20User%20Stories) – Acceptance criteria for each feature  
-- [Frontend Routes](05%20Frontend%20Routes) – React and Redux page structure  
-- [Wire Frames](06%20Wire%20Frames) – Professional designs created in Figma, Photoshop, Illustrator  
-- [Redux State Shape](07%20Redux%20State%20Shape) – Centralized data store structure  
+- [Feature List](01%E2%80%90-Feature-List) – Detailed MVP features  
+- [Database Schema](02%E2%80%90-Database-Schema) – Full schema with relationships and indexing  
+- [Backend API Routes](03%E2%80%90-Backend-API-Routes) – JSON endpoints for database access  
+- [User Stories](04%E2%80%90-User-Stories) – Acceptance criteria for each feature  
+- [Frontend Routes](05%E2%80%90-Frontend-Routes) – React and Redux page structure  
+- [Wire Frames](06%E2%80%90-Wire-Frames) – Professional designs created in Figma, Photoshop, Illustrator  
+- [Redux State Shape](07%E2%80%90-Redux-State-Shape) – Centralized data store structure  
 - [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/3) – Task tracking and workflow visualization
 
 ---
