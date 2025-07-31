@@ -21,7 +21,7 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
 - **Design Tools:** Figma, Photoshop, Illustrator  
 - **Deployment:** Currently on **Render** *(planned migration to AWS or Azure for scalability)*  
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLAlchemy-646464?style=for-the-badge&logo=sqlalchemy&logoColor=red" />
