@@ -12,6 +12,10 @@ It includes full support for Accounts Payable, vendor management, invoice lifecy
 ## 🔗 Live Diagram
 [**RedeemBooks Database Schema – dbdiagram.io**](https://dbdiagram.io/d/RedeemBooks-68896b98cca18e685c57f0de)
 
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/RedeemBooks.png" alt="db" />
+</p>
+
 ---
 
 ## 📋 Tables
