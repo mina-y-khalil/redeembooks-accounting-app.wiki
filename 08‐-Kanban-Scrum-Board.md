@@ -26,4 +26,4 @@ You can access the live **GitHub Kanban Board** here:
 
 ---
 
-This Kanban board is the **central project management tool**, ensuring every feature—from **authentication to multi-company AP workflows**—is tracked, reviewed, and delivered efficiently.
+This Kanban board is the **central project management tool**, ensuring every feature—from **authentication to multi-company AP workflows** is tracked, reviewed, and delivered efficiently.
