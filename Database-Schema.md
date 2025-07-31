@@ -1,5 +1,9 @@
 # 🗄️ Database Schema
 
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/dbschema.jpg" alt="db" />
+</p>
+
 This schema powers the **RedeemBooks Accounting App**, designed for **multi-company accounting operations**.  
 It includes full support for Accounts Payable, vendor management, invoice lifecycle, partial payments, audit logging, and more.
 
