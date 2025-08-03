@@ -17,8 +17,9 @@ These routes support full **CRUD operations** and power the React + Redux fronte
   </a>
 </p>
 
-Click the Postman logo above to open the live **RedeemBooks API Collection**.  
+Click the Postman logo above or [**RedeemBooks API Collection**](https://web.postman.co/workspace/My-Workspace~e89557e6-c7bc-4c88-8af8-bf232094de6d/collection/39496091-10a3b725-65f0-436c-b8aa-e2b2eb158587?action=share&source=copy-link&creator=39496091) to open the live collection.  
 Any updates you make in Postman will automatically sync to this link.
+
 
 ---
 
