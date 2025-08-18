@@ -84,4 +84,99 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
 ## 📸 Screenshots & Live Demo
 
 - 🌐 **Live Demo** 🔗 [Click Here](https://redeembooks-accounting-app.onrender.com)
-- Screenshots will be added later.
+
+---
+
+### 🔑 Access Pages
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/before-login.png" alt="Before Login" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/login_page.png" alt="Login Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/signup.png" alt="Signup Page" />
+</p>
+
+---
+
+### 🏠 Dashboard / Home
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/home-page.png" alt="Home Page" />
+</p>
+
+---
+
+### 🏢 Vendors
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/Vendors.png" alt="Vendors Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/Vendor_details_page.png" alt="Vendor Details Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/add-new-vendor-form.png" alt="Add New Vendor Form" />
+</p>
+
+---
+
+### 🗂️ Categories
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/Categories.png" alt="Categories Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/add-new-Categories.png" alt="Add New Categories Form" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/show-Categories-invoices.png" alt="Show Invoices by Category" />
+</p>
+
+---
+
+### 📑 Invoices
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/invoices-page.png" alt="Invoices Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/invoice-details-page.png" alt="Invoice Details Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/add-new-invoice-open-model.png" alt="Add New Invoice Modal" />
+</p>
+
+---
+
+### 💳 Payments
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/payments-page.png" alt="Payments Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/payment-details-page.png" alt="Payment Details Page" />
+</p>
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/add-new-payment-model.png" alt="Add New Payment Modal" />
+</p>
+
+---
+
+### 🗑️ Delete Confirmation
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/Delete-model.png" alt="Delete Confirmation Modal" />
+</p>
