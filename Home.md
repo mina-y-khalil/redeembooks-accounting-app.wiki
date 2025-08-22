@@ -45,7 +45,7 @@ My goal is to make RedeemBooks a **one-stop platform for complete company financ
   <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
 </p>
 
-➡️ [See full breakdown in the Wiki](https://github.com/mina-y-khalil/redeembooks-accounting-app/wiki/Tech-Stack)
+➡️ [See full breakdown here](https://github.com/mina-y-khalil/redeembooks-accounting-app/wiki/Tech-Stack)
 
 ---
 
